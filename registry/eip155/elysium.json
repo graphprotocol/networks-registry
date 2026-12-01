@@ -8,8 +8,14 @@
   "relations": [{ "kind": "l2Of", "network": "hyper-evm" }],
   "services": {
     "subgraphs": [],
-    "firehose": ["mainnet.elysium.streamingfast.io:443"],
-    "substreams": ["mainnet.elysium.streamingfast.io:443"]
+    "firehose": [
+      "mainnet.elysium.streamingfast.io:443",
+      "elysium.firehose.pinax.network:443"
+    ],
+    "substreams": [
+      "mainnet.elysium.streamingfast.io:443",
+      "elysium.substreams.pinax.network:443"
+    ]
   },
   "networkType": "mainnet",
   "issuanceRewards": false,
@@ -26,5 +32,8 @@
     },
     "blockFeatures": ["extended"]
   },
-  "rpcUrls": ["https://rpc.elysium.kinetiq.xyz"]
+  "rpcUrls": [
+    "https://rpc.elysium.kinetiq.xyz",
+    "https://elysium.rpc.pinax.network"
+  ]
 }
