@@ -1,9 +1,9 @@
 {
   "$schema": "https://networks-registry.thegraph.com/TheGraphNetworksRegistrySchema_v0_8.json",
-  "version": "0.8.18",
+  "version": "0.8.19",
   "title": "The Graph networks registry",
   "description": "This registry was generated and validated at https://github.com/graphprotocol/networks-registry",
-  "updatedAt": "2026-11-25T14:37:09.687Z",
+  "updatedAt": "2026-12-01T20:41:56.869Z",
   "networks": [
     {
       "id": "mainnet",
@@ -8403,10 +8403,12 @@
       "services": {
         "subgraphs": [],
         "firehose": [
-          "mainnet.elysium.streamingfast.io:443"
+          "mainnet.elysium.streamingfast.io:443",
+          "elysium.firehose.pinax.network:443"
         ],
         "substreams": [
-          "mainnet.elysium.streamingfast.io:443"
+          "mainnet.elysium.streamingfast.io:443",
+          "elysium.substreams.pinax.network:443"
         ]
       },
       "networkType": "mainnet",
@@ -8427,7 +8429,9 @@
         ]
       },
       "rpcUrls": [
-        "https://rpc.elysium.kinetiq.xyz"
+        "https://rpc.elysium.kinetiq.xyz",
+        "https://elysium.rpc.pinax.network",
+        "https://elysium.drpc.org"
       ]
     },
     {
