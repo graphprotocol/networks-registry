@@ -18,7 +18,9 @@ jobs:
 
       - name: Install grpcurl
         run: |
-          curl -sSL "https://github.com/fullstorydev/grpcurl/releases/download/v1.9.2/grpcurl_1.9.2_linux_x86_64.tar.gz" | tar -xz -C /usr/local/bin
+          curl -fsSL --retry 3 --retry-all-errors -o "$RUNNER_TEMP/grpcurl.tar.gz" \
+            "https://github.com/fullstorydev/grpcurl/releases/download/v1.9.2/grpcurl_1.9.2_linux_x86_64.tar.gz"
+          tar -xzf "$RUNNER_TEMP/grpcurl.tar.gz" -C /usr/local/bin grpcurl
           chmod +x /usr/local/bin/grpcurl
 
       - name: Setup Bun
