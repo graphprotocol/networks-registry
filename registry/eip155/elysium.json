@@ -34,6 +34,7 @@
   },
   "rpcUrls": [
     "https://rpc.elysium.kinetiq.xyz",
-    "https://elysium.rpc.pinax.network"
+    "https://elysium.rpc.pinax.network",
+    "https://elysium.drpc.org"
   ]
 }
