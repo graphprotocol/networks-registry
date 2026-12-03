@@ -1,7 +1,7 @@
 {
   "id": "robinhood",
   "shortName": "Robinhood Chain",
-  "fullName": "Robinhood Chain Mainnet",
+  "fullName": "Robinhood Chain",
   "aliases": ["evm-4663", "robinhood-mainnet", "robinhood-chain"],
   "caip2Id": "eip155:4663",
   "networkType": "mainnet",
