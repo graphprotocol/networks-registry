@@ -1,9 +1,9 @@
 {
   "$schema": "https://networks-registry.thegraph.com/TheGraphNetworksRegistrySchema_v0_8.json",
-  "version": "0.8.19",
+  "version": "0.8.20",
   "title": "The Graph networks registry",
   "description": "This registry was generated and validated at https://github.com/graphprotocol/networks-registry",
-  "updatedAt": "2026-12-01T20:41:56.869Z",
+  "updatedAt": "2026-12-03T20:32:57.315Z",
   "networks": [
     {
       "id": "mainnet",
@@ -5568,7 +5568,7 @@
     {
       "id": "robinhood",
       "shortName": "Robinhood Chain",
-      "fullName": "Robinhood Chain Mainnet",
+      "fullName": "Robinhood Chain",
       "aliases": [
         "evm-4663",
         "robinhood-mainnet",

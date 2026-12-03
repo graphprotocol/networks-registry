@@ -1,4 +1,4 @@
-# Networks Registry v0.9.1
+# Networks Registry v0.9.2
 
 Auto-generated from the networks registry on every release.
 
