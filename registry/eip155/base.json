@@ -34,11 +34,6 @@
           "deploymentId": "https://subgraphs.graphops.xyz/v1/deploymentCID/{DEPLOYMENT_ID}/{API_KEY}"
         },
         "description": "GraphOps routes GraphQL queries for any Subgraph on The Graph Network, authenticated with a GraphOps API key."
-      },
-      {
-        "kind": "studio",
-        "provider": "https://api.studio.thegraph.com/deploy",
-        "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
       }
     ],
     "firehose": [
