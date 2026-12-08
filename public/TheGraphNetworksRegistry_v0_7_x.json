@@ -1,9 +1,9 @@
 {
   "$schema": "https://networks-registry.thegraph.com/TheGraphNetworksRegistrySchema_v0_7.json",
-  "version": "0.7.143",
+  "version": "0.7.144",
   "title": "The Graph networks registry",
   "description": "This registry was generated and validated at https://github.com/graphprotocol/networks-registry",
-  "updatedAt": "2026-12-03T20:32:57.197Z",
+  "updatedAt": "2026-12-08T17:04:49.453Z",
   "networks": [
     {
       "id": "mainnet",
@@ -7075,9 +7075,7 @@
         }
       ],
       "services": {
-        "subgraphs": [
-          "https://api.studio.thegraph.com/deploy"
-        ],
+        "subgraphs": [],
         "firehose": [
           "base.firehose.pinax.network:443",
           "base-mainnet.streamingfast.io:443"

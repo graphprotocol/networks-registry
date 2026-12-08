@@ -1,9 +1,9 @@
 {
   "$schema": "https://networks-registry.thegraph.com/TheGraphNetworksRegistrySchema_v0_9.json",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "title": "The Graph networks registry",
   "description": "This registry was generated and validated at https://github.com/graphprotocol/networks-registry",
-  "updatedAt": "2026-12-03T20:32:57.122Z",
+  "updatedAt": "2026-12-08T17:04:49.407Z",
   "networks": [
     {
       "id": "mainnet",
@@ -8412,11 +8412,6 @@
               "deploymentId": "https://subgraphs.graphops.xyz/v1/deploymentCID/{DEPLOYMENT_ID}/{API_KEY}"
             },
             "description": "GraphOps routes GraphQL queries for any Subgraph on The Graph Network, authenticated with a GraphOps API key."
-          },
-          {
-            "kind": "studio",
-            "provider": "https://api.studio.thegraph.com/deploy",
-            "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
           }
         ],
         "firehose": [
