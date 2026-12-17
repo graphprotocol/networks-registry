@@ -1,9 +1,9 @@
 {
   "$schema": "https://networks-registry.thegraph.com/TheGraphNetworksRegistrySchema_v0_8.json",
-  "version": "0.8.21",
+  "version": "0.8.22",
   "title": "The Graph networks registry",
   "description": "This registry was generated and validated at https://github.com/graphprotocol/networks-registry",
-  "updatedAt": "2026-12-08T17:04:49.526Z",
+  "updatedAt": "2026-12-17T23:26:16.655Z",
   "networks": [
     {
       "id": "mainnet",

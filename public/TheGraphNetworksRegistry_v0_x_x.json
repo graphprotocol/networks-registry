@@ -1,9 +1,9 @@
 {
-  "$schema": "https://networks-registry.thegraph.com/TheGraphNetworksRegistrySchema_v0_9.json",
-  "version": "0.9.3",
+  "$schema": "https://networks-registry.thegraph.com/TheGraphNetworksRegistrySchema_v0_10.json",
+  "version": "0.10.0",
   "title": "The Graph networks registry",
   "description": "This registry was generated and validated at https://github.com/graphprotocol/networks-registry",
-  "updatedAt": "2026-12-08T17:04:49.407Z",
+  "updatedAt": "2026-12-17T23:26:16.510Z",
   "networks": [
     {
       "id": "mainnet",
@@ -67,6 +67,13 @@
             "kind": "studio",
             "provider": "https://api.studio.thegraph.com/deploy",
             "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -180,6 +187,13 @@
             "kind": "studio",
             "provider": "https://api.studio.thegraph.com/deploy",
             "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -951,6 +965,13 @@
             "kind": "studio",
             "provider": "https://api.studio.thegraph.com/deploy",
             "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -2202,6 +2223,13 @@
             "kind": "curation",
             "provider": "the-graph-foundation",
             "description": "The Graph Foundation will provide curation support for all published Subgraphs on Polygon Mainnet until October 8, 2026."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -5268,6 +5296,13 @@
             "kind": "studio",
             "provider": "https://api.studio.thegraph.com/deploy",
             "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -5384,6 +5419,13 @@
             "kind": "studio",
             "provider": "https://api.studio.thegraph.com/deploy",
             "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -6036,6 +6078,13 @@
             "kind": "studio",
             "provider": "https://api.studio.thegraph.com/deploy",
             "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -6924,6 +6973,13 @@
             "kind": "curation",
             "provider": "the-graph-foundation",
             "description": "The Graph Foundation will provide curation support for all published Subgraphs on BNB Smart Chain Mainnet until October 8, 2026."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -8412,6 +8468,13 @@
               "deploymentId": "https://subgraphs.graphops.xyz/v1/deploymentCID/{DEPLOYMENT_ID}/{API_KEY}"
             },
             "description": "GraphOps routes GraphQL queries for any Subgraph on The Graph Network, authenticated with a GraphOps API key."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
@@ -8526,6 +8589,13 @@
             "kind": "studio",
             "provider": "https://api.studio.thegraph.com/deploy",
             "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+          },
+          {
+            "kind": "dips",
+            "provider": "the-graph-foundation",
+            "protocolNetworks": [
+              "eip155:421614"
+            ]
           }
         ],
         "firehose": [
