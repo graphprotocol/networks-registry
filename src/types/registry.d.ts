@@ -163,7 +163,7 @@ export interface Network {
    */
   services: {
     /**
-     * Subgraph service entries (gateway, studio, backstop, curation)
+     * Subgraph service entries (gateway, studio, backstop, curation, dips)
      */
     subgraphs?: SubgraphsService[];
     /**
@@ -234,13 +234,13 @@ export interface Network {
   }[];
 }
 /**
- * Subgraph service entry. Gateway entries must carry queryUrls; other kinds must not
+ * Only gateway entries require and allow queryUrls. Only DIPS entries require and allow protocolNetworks.
  */
 export interface SubgraphsService {
   /**
    * Kind of Subgraph service entry
    */
-  kind: "gateway" | "studio" | "backstop" | "curation";
+  kind: "gateway" | "studio" | "backstop" | "curation" | "dips";
   /**
    * Provider identifier or URL for this entry, e.g. a gateway base URL, a studio deployment URL, a backstop provider like infradao or a curation provider like the-graph-foundation
    */
@@ -250,6 +250,15 @@ export interface SubgraphsService {
    * [optional] Human-readable description of the entry
    */
   description?: string;
+  /**
+   * Protocol chains on which DIPS can request indexing of this network.
+   *
+   * @minItems 1
+   */
+  protocolNetworks?: [
+    "eip155:421614" | "eip155:42161",
+    ...("eip155:421614" | "eip155:42161")[],
+  ];
 }
 /**
  * Gateway query URL templates. Replace each placeholder with its value to get the GraphQL endpoint

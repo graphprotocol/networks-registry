@@ -34,6 +34,11 @@
           "deploymentId": "https://subgraphs.graphops.xyz/v1/deploymentCID/{DEPLOYMENT_ID}/{API_KEY}"
         },
         "description": "GraphOps routes GraphQL queries for any Subgraph on The Graph Network, authenticated with a GraphOps API key."
+      },
+      {
+        "kind": "dips",
+        "provider": "the-graph-foundation",
+        "protocolNetworks": ["eip155:421614"]
       }
     ],
     "firehose": [

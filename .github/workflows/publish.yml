@@ -86,6 +86,10 @@ jobs:
           GIT_COMMITTER_NAME: ${{ steps.import-gpg.outputs.name }}
           GIT_COMMITTER_EMAIL: ${{ steps.import-gpg.outputs.email }}
 
+      # A patch release would overwrite the old schema before the backport runs.
+      - name: Keep DIPS out of v0.9 and earlier feeds
+        run: jq -e '.version | split(".") | map(tonumber) | .[0] > 0 or .[1] >= 10' package.json
+
       - name: Generate registry
         run: bun generate:public
 
@@ -94,6 +98,9 @@ jobs:
 
       - name: Backport registry to v0.8.x
         run: bun backport:v08x
+
+      - name: Backport registry to v0.9.x
+        run: bun backport:v09x
 
       - name: Generate table
         run: bun generate:table

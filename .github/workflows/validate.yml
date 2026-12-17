@@ -24,6 +24,9 @@ jobs:
       - name: Validate schema
         run: bun validate:schema
 
+      - name: Test subgraph services
+        run: bun test src/subgraphs.test.ts
+
       - name: Validate logic
         run: bun validate:networks
 

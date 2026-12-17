@@ -39,6 +39,7 @@ Each chain should be defined as a JSON file in the `registry` directory with the
       Both templates must start with `provider`. Replace every placeholder to get the GraphQL endpoint; do not derive query URLs from `provider`
 
     - `kind: "backstop"` - backstop indexing support, `provider` is the backstop provider, e.g. `infradao` or `streamingfast`
+    - `kind: "dips"` - Studio can request indexing agreements for this EVM chain. Set `provider` to `the-graph-foundation`. List each approved protocol chain once in `protocolNetworks`. Use `["eip155:421614"]` for Arbitrum Sepolia only. Add `"eip155:42161"` only after approval for Arbitrum One. Remove the entry to disable DIPS on both. This entry does not grant Studio index node support.
     - `kind: "curation"` - curation support, `provider` is the curation provider, e.g. `the-graph-foundation`
 
   - `firehose` - Firehose support and endpoints
