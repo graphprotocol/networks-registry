@@ -41,6 +41,11 @@
         "kind": "studio",
         "provider": "https://api.studio.thegraph.com/deploy",
         "description": "Subgraph Studio is The Graph's developer portal for managing API keys and usage-based billing (via card or GRT) as well as deploying, testing, and publishing Subgraphs to The Graph Network."
+      },
+      {
+        "kind": "dips",
+        "provider": "the-graph-foundation",
+        "protocolNetworks": ["eip155:421614"]
       }
     ],
     "firehose": ["basesepolia.firehose.pinax.network:443"],

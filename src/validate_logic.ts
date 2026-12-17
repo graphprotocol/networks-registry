@@ -305,6 +305,13 @@ function validateServices(networks: Network[]) {
 				);
 			}
 			seenSubgraphs.add(key);
+			if (kind === "dips") {
+				// The schema checks the provider and protocol chains. Studio requires an EVM source.
+				if (!/^eip155:[1-9][0-9]*$/.test(network.caip2Id)) {
+					ERRORS.push(`\`${network.id}\` - DIPS requires an EVM source network`);
+				}
+				continue;
+			}
 			const allowed = {
 				gateway: ALLOWED_SG_GATEWAY_PROVIDERS,
 				studio: ALLOWED_SG_STUDIO_PROVIDERS,

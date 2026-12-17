@@ -43,7 +43,7 @@
       "properties": {
         "kind": {
           "type": "string",
-          "enum": ["gateway", "studio", "backstop", "curation"],
+          "enum": ["gateway", "studio", "backstop", "curation", "dips"],
           "description": "Kind of Subgraph service entry"
         },
         "provider": {
@@ -54,17 +54,38 @@
         "description": {
           "type": "string",
           "description": "[optional] Human-readable description of the entry"
+        },
+        "protocolNetworks": {
+          "type": "array",
+          "description": "Protocol chains on which DIPS can request indexing of this network.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": ["eip155:421614", "eip155:42161"]
+          }
         }
       },
       "required": ["kind", "provider"],
       "additionalProperties": false,
       "if": { "properties": { "kind": { "const": "gateway" } } },
       "then": {
-        "properties": { "queryUrls": true },
+        "properties": { "queryUrls": true, "protocolNetworks": false },
         "required": ["queryUrls"]
       },
-      "else": { "properties": { "queryUrls": false } },
-      "description": "Subgraph service entry. Gateway entries must carry queryUrls; other kinds must not"
+      "else": {
+        "properties": { "queryUrls": false },
+        "if": { "properties": { "kind": { "const": "dips" } } },
+        "then": {
+          "properties": {
+            "protocolNetworks": true,
+            "provider": { "const": "the-graph-foundation" }
+          },
+          "required": ["protocolNetworks"]
+        },
+        "else": { "properties": { "protocolNetworks": false } }
+      },
+      "description": "Only gateway entries require and allow queryUrls. Only DIPS entries require and allow protocolNetworks."
     },
     "SubgraphQueryUrls": {
       "type": "object",
@@ -276,7 +297,7 @@
             "subgraphs": {
               "type": "array",
               "items": { "$ref": "#/$defs/SubgraphsService" },
-              "description": "Subgraph service entries (gateway, studio, backstop, curation)"
+              "description": "Subgraph service entries (gateway, studio, backstop, curation, dips)"
             },
             "firehose": {
               "type": "array",
