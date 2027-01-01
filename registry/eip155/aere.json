@@ -1,0 +1,15 @@
+{
+  "id": "aere",
+  "shortName": "Aere",
+  "fullName": "Aere Network Mainnet",
+  "aliases": ["aere-mainnet", "evm-2800"],
+  "caip2Id": "eip155:2800",
+  "graphNode": { "protocol": "ethereum" },
+  "explorerUrls": ["https://explorer.aere.network"],
+  "rpcUrls": ["https://rpc.aere.network", "https://rpc2.aere.network"],
+  "services": { "subgraphs": [] },
+  "networkType": "mainnet",
+  "issuanceRewards": false,
+  "nativeToken": "AERE",
+  "docsUrl": "https://aere.network/docs"
+}

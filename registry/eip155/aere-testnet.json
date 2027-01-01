@@ -1,0 +1,17 @@
+{
+  "id": "aere-testnet",
+  "shortName": "Aere",
+  "secondName": "Testnet",
+  "fullName": "Aere Network Testnet",
+  "aliases": ["evm-28001"],
+  "caip2Id": "eip155:28001",
+  "graphNode": { "protocol": "ethereum" },
+  "explorerUrls": ["https://aere.network/testnet-explorer"],
+  "rpcUrls": ["https://testnet-rpc.aere.network"],
+  "services": { "subgraphs": [] },
+  "networkType": "testnet",
+  "relations": [{ "kind": "testnetOf", "network": "aere" }],
+  "issuanceRewards": false,
+  "nativeToken": "tAERE",
+  "docsUrl": "https://aere.network/testnet"
+}
